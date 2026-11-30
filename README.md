@@ -16,7 +16,7 @@ Computer Science graduate (B.Sc.) from Philipps University Marburg, Germany, wit
 | Project | Overview |
 | --- | --- |
 | [Metanome Frontend](https://github.com/Mohsens96/Metanome-Frontend-React) | Bachelor's thesis: frontend modernization and DPQL integration with React and TypeScript, data visualization and automated tests. |
-| [Big Data Systems](https://github.com/Farhad573/BigDataSystem-WS2023) | Collaborative university project: distributed data profiling and inclusion dependency discovery with Java, Akka and Maven. |
+| [Big Data Systems](https://github.com/Mohsens96/BigDataSystem-WS2023) | Collaborative university project: distributed data profiling and inclusion dependency discovery with Java, Akka and Maven. |
 
 ## Currently exploring
 
