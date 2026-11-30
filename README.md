@@ -1,3 +1,36 @@
+# Hi, I'm Mohsen 👋
+
+Computer Science graduate (B.Sc.) from Philipps University Marburg, Germany, with an interest in software engineering, distributed systems and DevOps.
+
+## Technical skills
+
+- **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, D3.js
+- **Backend:** Java, REST APIs, Maven
+- **Databases:** SQL, PostgreSQL
+- **Testing:** Vitest, Playwright, JUnit
+- **Infrastructure:** Linux, Docker, Bash, Git, GitLab CI/CD
+- **Cloud & automation:** AWS, Ansible and Kubernetes fundamentals
+
+## Featured projects
+
+| Project | Overview |
+| --- | --- |
+| [Metanome Frontend](https://github.com/Mohsens96/Metanome-Frontend-React) | Bachelor's thesis: frontend modernization and DPQL integration with React and TypeScript, data visualization and automated tests. |
+| [Big Data Systems](https://github.com/Farhad573/BigDataSystem-WS2023) | Collaborative university project: distributed data profiling and inclusion dependency discovery with Java, Akka and Maven. |
+
+## Currently exploring
+
+- AI-assisted software development
+- Software architecture and clean code
+- CI/CD and infrastructure automation
+- Automated testing and reliable deployment workflows
+
+## Education
+
+B.Sc. Computer Science — Philipps University Marburg, Germany
+
+---
+
 ## Hi there 👋
 
 <!--
