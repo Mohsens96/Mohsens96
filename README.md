@@ -16,6 +16,7 @@ Computer Science graduate (B.Sc.) from Philipps University Marburg, Germany, wit
 | Project | Overview |
 | --- | --- |
 | [Metanome Frontend](https://github.com/Mohsens96/Metanome-Frontend-React) | Bachelor's thesis: frontend modernization and DPQL integration with React and TypeScript, data visualization and automated tests. |
+| [Laboratory Sample Management (FoPra)](https://github.com/Mohsens96/Probenmanagement_FoPra) | Collaborative advanced software lab project with the Institute of Virology: Java 17, Spring Boot, Vaadin, PostgreSQL and Excel processing. My contributions include study management and analysis result uploads. |
 | [Big Data Systems](https://github.com/Mohsens96/BigDataSystem-WS2023) | Collaborative university project: distributed data profiling and inclusion dependency discovery with Java, Akka and Maven. |
 
 | [DevOps Lab](https://github.com/Mohsens96/DevOps-Lab) | Personal learning lab for Docker, Bash automation, Ansible and monitoring. |
